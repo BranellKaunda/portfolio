@@ -48,7 +48,7 @@ const projects = [
     links: [
       {
         label: "View app",
-        url: "https://pick-production-ceks2g.laravel.cloud/",
+        url: "https://pick-production-mnl7ua.laravel.cloud/",
       },
     ],
   },
